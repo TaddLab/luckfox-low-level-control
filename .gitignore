@@ -66,3 +66,52 @@ vcpkg_installed/
 # test output & cache
 Testing/
 .cache/
+
+
+
+# ==================================
+# VS Code
+# ==================================
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+
+# ==================================
+# Python
+# ==================================
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# ==================================
+# Environment and secrets
+# ==================================
+.env
+.env.*
+!.env.example
+secrets/
+
+# ==================================
+# Linux temporary files
+# ==================================
+*~
+.nfs*
+
+# ==================================
+# ARM / Embedded build artifacts
+# ==================================
+*.elf
+*.hex
+*.map
+*.axf
+*.uf2
+
+# ==================================
+# Editor / OS
+# ==================================
+.DS_Store
+Thumbs.db
